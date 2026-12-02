@@ -5,7 +5,9 @@ permalink: /teaching/
 author_profile: true
 ---
 **Columbia Univeristy, New York NY**
+- Guest Lecture, “Data Centers and Impact on Communities,” GU4200 Environment, Health, and Justice, Fall 2026
 - Guest Lecture, "Just Energy Transition”, PS5805 Equity, Energy and the Built Environment: Current Practices and Future Transitions, Summer 2025
+- Invited Workshop Speaker, “Understanding Climate Obstruction: Industry Strategies and Their Influence on Policy,” Columbia Youth Climate Summit, Spring 2025
 - Guest Lecture, “Implementing the clean energy transition at home: Solar disparities", PS5805 section D01 Equity, Energy and the Built Environment, Summer 2024
   
 **Northeastern University, Boston MA**
