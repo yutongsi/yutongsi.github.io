@@ -18,7 +18,7 @@ author_profile: true
 You can find the full publication list on my [Google Scholar](https://scholar.google.com/citations?user=wgggEW8AAAAJ&hl=en) profile.
 
 ## Journal Articles
-- Li, Qian, **Yutong Si**, Farzana Y. Khan, Taylor Krause, Jordyn Birmingham, Daritza de Los Santos, Antonella Dominique Fasulo, and Diana Hernández. 2026. [“Who Pays the Bills, Who Bears the Burden? A Mixed-Methods Examination of Utility Bill-Paying Responsibility and Energy Insecurity Among New York City Residents.”](https://doi.org/10.1016/j.enbuild.2026.11829) Energy and Buildings. Article 118295. https://doi.org/10.1016/j.enbuild.2026.118295.
+- Li, Qian, **Yutong Si**, Farzana Y. Khan, Taylor Krause, Jordyn Birmingham, Daritza de Los Santos, Antonella Dominique Fasulo, and Diana Hernández. 2026. [“Who Pays the Bills, Who Bears the Burden? A Mixed-Methods Examination of Utility Bill-Paying Responsibility and Energy Insecurity Among New York City Residents.”](https://www.sciencedirect.com/science/article/abs/pii/S0378778826013551?via%3Dihub) Energy and Buildings. Article 118295. https://doi.org/10.1016/j.enbuild.2026.118295.
 
 - **Si, Yutong**, Qian Li, Farzana Khan, and Diana Hernández. 2026. [“The Felt Experience of Energy Insecurity: Revealing an Affective Continuum based
 on Sentiment Analysis Among New York City Residents.”](https://www.sciencedirect.com/science/article/abs/pii/S2214629626003154?via%3Dihub) Energy Research & Social Science. 139. https://doi.org/10.1016/j.erss.2026.104844
